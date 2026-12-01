@@ -39,6 +39,4 @@ Player name, discoveries, quest completions, quiz answers, XP, and badges are st
 
 The map loads tiles from OpenStreetMap's standard tile service and displays its required attribution. A network connection is needed to render map tiles.
 
-## Deployment
 
-The GitHub repository is `Raghav072/flora_fauna`. Install dependencies, run `npm run build`, and deploy the generated `dist/` folder to Vercel or another static host.
